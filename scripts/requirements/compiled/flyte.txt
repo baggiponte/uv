@@ -13,7 +13,7 @@ attrs==23.2.0
 autoflake==2.2.1
 cachetools==5.3.2
     # via google-auth
-certifi==2023.11.17
+certifi==2026.10.18
     # via requests
 cfgv==3.4.0
     # via pre-commit
@@ -33,7 +33,7 @@ exceptiongroup==1.2.0
     #   pytest
 executing==2.0.1
     # via stack-data
-filelock==3.13.1
+filelock==4.3.0
     # via virtualenv
 flatbuffers==23.5.26
     # via tensorflow
@@ -118,7 +118,7 @@ numpy==1.26.3
     #   scipy
     #   tensorboard
     #   tensorflow
-oauthlib==3.2.2
+oauthlib==4.0.1
     # via requests-oauthlib
 opt-einsum==3.3.0
     # via tensorflow
@@ -130,7 +130,7 @@ parso==0.8.3
     # via jedi
 pexpect==4.9.0
     # via ipython
-pillow==10.2.0
+pillow==13.0.0
 platformdirs==4.1.0
     # via virtualenv
 pluggy==1.3.0
@@ -154,7 +154,7 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.2
     # via stack-data
-pyasn1==0.5.1
+pyasn1==0.6.5
     # via
     #   pyasn1-modules
     #   rsa
@@ -224,7 +224,7 @@ tomli==2.0.1
     #   autoflake
     #   mypy
     #   pytest
-torch==1.12.1
+torch==2.13.0
 traitlets==5.14.1
     # via
     #   ipython
